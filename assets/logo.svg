@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160">
+<title>ARA 849 — Colorização Histórica</title>
+<rect width="160" height="160" rx="24" fill="#e9dfc8"/>
+<rect x="18" y="30" width="58" height="74" fill="#fffdf6" transform="rotate(-5 47 67)"/>
+<rect x="25" y="37" width="44" height="46" fill="#a8a8a8" transform="rotate(-5 47 67)"/>
+<polygon points="25,83 47,55 69,83" fill="#606060" transform="rotate(-5 47 67)"/>
+<rect x="84" y="30" width="58" height="74" fill="#fffdf6" transform="rotate(4 113 67)"/>
+<rect x="91" y="37" width="44" height="46" fill="#a5cae5" transform="rotate(4 113 67)"/>
+<polygon points="91,83 113,55 135,83" fill="#406335" transform="rotate(4 113 67)"/>
+<circle cx="124" cy="48" r="7" fill="#f6d365" transform="rotate(4 113 67)"/>
+<polygon points="14,26 34,26 14,46" fill="#2e2a24"/>
+<polygon points="146,26 126,26 146,46" fill="#2e2a24"/>
+<text x="80" y="140" text-anchor="middle" font-family="sans-serif" font-size="17" font-weight="bold" fill="#5a3d22">849</text>
+</svg>
